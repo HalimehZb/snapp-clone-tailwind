@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+
+:root {}
+
+@theme {
+    --color-green-2: #21aa58;
+    --color-gray-2: #f2f5f8;
+    --color-gray-1: #a3a3a3;
+    --color-gray-0: hsla(0, 0%, 100%, .18);
+    --color-mint-500: oklch(0.72 0.11 178);
+}
+
+@font-face {
+    font-family: IRANSansMobile-fa;
+    font-style: normal;
+    font-weight: bold;
+    src: url('https://passenger-pwa-cdn.snapp.ir/fonts/Iran-sans-fa/fa-Iran-sans-web-bold.woff2');
+    font-display: fallback;
+}
+
+@font-face {
+    font-family: IRANSansMobile-fa;
+    font-style: normal;
+    font-weight: 300;
+    src: url('https://passenger-pwa-cdn.snapp.ir/fonts/Iran-sans-fa/fa-Iran-sans-web-light.woff2');
+    font-display: fallback;
+}
